@@ -1,3 +1,3 @@
 # crypto-task
 
-Crypto Task Automation 
+Crypto Task Automation Bot is a 
