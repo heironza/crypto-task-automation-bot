@@ -1,4 +1,4 @@
 # crypto-task
 
 Crypto Task Automation Bot is a command-line utility for task automation bot
-workflows, combining 
+workflows, combining local CLI tooling 
