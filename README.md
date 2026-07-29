@@ -8,4 +8,5 @@ execution. It keeps runs deterministic, inspectable, and easy to script.
 
 [Latest release](../../releases/latest)
 
-Compatibility: Windows, 
+Compatibility: Windows, macOS and Linux.
+
