@@ -10,3 +10,5 @@ execution. It keeps runs deterministic, inspectable, and easy to script.
 
 Compatibility: Windows, macOS and Linux.
 
+## Result
+
