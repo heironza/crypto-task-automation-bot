@@ -12,3 +12,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
+The result view 
