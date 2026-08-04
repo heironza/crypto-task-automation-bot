@@ -12,4 +12,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-The result view 
+The result view collects the run 
