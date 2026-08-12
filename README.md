@@ -12,4 +12,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-The result view collects the run outcome, key findings, and output 
+The result view collects the run outcome, key findings, and output locations in one
