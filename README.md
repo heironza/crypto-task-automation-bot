@@ -13,4 +13,6 @@ Compatibility: Windows, macOS and Linux.
 ## Result
 
 The result view collects the run outcome, key findings, and output locations in one
-place. Review the summary before moving to follow-up 
+place. Review the summary before moving to follow-up work.
+
+![crypto-task 
