@@ -15,4 +15,6 @@ Compatibility: Windows, macOS and Linux.
 The result view collects the run outcome, key findings, and output locations in one
 place. Review the summary before moving to follow-up work.
 
-![crypto-task 
+![crypto-task verification output](assets/crypto-task-view1-140601.png)
+
+- 
