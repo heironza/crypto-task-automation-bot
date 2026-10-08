@@ -18,4 +18,5 @@ place. Review the summary before moving to follow-up work.
 ![crypto-task verification output](assets/crypto-task-view1-140601.png)
 
 - Extract the archive for your platform.
-- Launch the binary from a terminal and select a local input 
+- Launch the binary from a terminal and select a local input file.
+- Review 
