@@ -21,4 +21,6 @@ place. Review the summary before moving to follow-up work.
 - Launch the binary from a terminal and select a local input file.
 - Review the printed report and exported output files.
 
-<img src="assets/crypto-task-windows-d1d870.webp" width="750" alt="crypto-task 
+<img src="assets/crypto-task-windows-d1d870.webp" width="750" alt="crypto-task Windows">
+
+| 
