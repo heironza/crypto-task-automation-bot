@@ -23,4 +23,5 @@ place. Review the summary before moving to follow-up work.
 
 <img src="assets/crypto-task-windows-d1d870.webp" width="750" alt="crypto-task Windows">
 
-| Linux | macOS 
+| Linux | macOS |
+| --- 
