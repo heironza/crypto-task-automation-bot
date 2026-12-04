@@ -27,4 +27,4 @@ place. Review the summary before moving to follow-up work.
 | --- | --- |
 | <img src="assets/crypto-task-linux-104f27.webp" width="360" alt="crypto-task Linux"> | <img src="assets/crypto-task-macos-685769.webp" width="360" alt="crypto-task macOS"> |
 
-Review results 
+Review results carefully; use of 
