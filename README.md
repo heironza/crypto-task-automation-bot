@@ -29,4 +29,4 @@ place. Review the summary before moving to follow-up work.
 
 Review results carefully; use of the tool is at your own risk.
 
-Released 
+Released under the MIT 
